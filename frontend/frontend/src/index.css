@@ -1,0 +1,21 @@
+:root {
+  font-family: "Avenir Next", system-ui, sans-serif;
+  color: #182e29;
+  background: #eaf0eb;
+  line-height: 1.5;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}

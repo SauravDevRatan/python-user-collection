@@ -1,0 +1,38 @@
+
+[
+  {
+    "id": 1,
+    "fullname": "Rahul Sharma",
+    "email": "rahul@gmail.com",
+    "age": 24,
+    "city": "Delhi"
+  },
+  {
+    "id": 2,
+    "fullname": "Priya Verma",
+    "email": "priya@gmail.com",
+    "age": 26,
+    "city": "Mumbai"
+  },
+  {
+    "id": 3,
+    "fullname": "Amit Kumar",
+    "email": "amit@gmail.com",
+    "age": 23,
+    "city": "Patna"
+  },
+  {
+    "id": 4,
+    "fullname": "Sneha Singh",
+    "email": "sneha@gmail.com",
+    "age": 25,
+    "city": "Bangalore"
+  },
+  {
+    "id": 5,
+    "fullname": "Vikash Gupta",
+    "email": "vikash@gmail.com",
+    "age": 28,
+    "city": "Hyderabad"
+  }
+]

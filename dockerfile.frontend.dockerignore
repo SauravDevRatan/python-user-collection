@@ -1,0 +1,11 @@
+**
+!frontend/
+!frontend/frontend/
+!frontend/frontend/index.html
+!frontend/frontend/package.json
+!frontend/frontend/package-lock.json
+!frontend/frontend/vite.config.js
+!frontend/frontend/public/
+!frontend/frontend/public/**
+!frontend/frontend/src/
+!frontend/frontend/src/**
